@@ -1,5 +1,5 @@
 {% set name = "apstools" %}
-{% set version = "1.8.3rc1" %}
+{% set version = "1.8.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: "6baa49cd60d3e1c1b03f2dfe6ea958e12d1992a56c90d82ba6570e970f0296ca"
+  sha256: "7cc2117569b43f8b4ee212c24c4f9a3856690a7694f35d8db4535a694611c088"
 
 build:
   entry_points:
