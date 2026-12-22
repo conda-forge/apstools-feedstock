@@ -1,5 +1,5 @@
 {% set name = "apstools" %}
-{% set version = "1.8.1" %}
+{% set version = "1.8.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: "869bda64d3de4c07aae4258e9b86b0d4e9889da001e4903115fd210ddceb6daf"
+  sha256: "381981aad499530d73ecd18dd4d6cb5dfc8722415cfc239bd96c24f341a9b0b9"
 
 build:
   entry_points:
@@ -35,7 +35,7 @@ requirements:
     - intake <=1
     - matplotlib-base
     - mongoquery >=1.3.6
-    - numpy  # ?? >=2
+    - numpy >=2
     - openpyxl
     - ophyd >=1.6.1
     - pandas
